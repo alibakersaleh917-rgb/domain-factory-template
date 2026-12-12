@@ -302,3 +302,6 @@
 2026-12-09 16:30:34,915 INFO Run started target_count=0 batch_mode=True allow_delay=False
 2026-12-09 16:30:34,915 INFO No publication today (humanized schedule)
 2026-12-09 16:30:34,915 INFO stage=run_total duration_s=0.00
+2026-12-12 18:01:18,534 INFO Run started target_count=0 batch_mode=True allow_delay=False
+2026-12-12 18:01:18,534 INFO No publication today (humanized schedule)
+2026-12-12 18:01:18,534 INFO stage=run_total duration_s=0.00
